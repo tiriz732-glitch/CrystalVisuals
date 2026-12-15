@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "handvisuals",
+  "version": "${version}",
+  "name": "CrystalVisuals",
+  "description": "Custom hand position, scale and swing animations",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.visuals.hand.HandVisualsClient"
+    ]
+  },
+  "mixins": [
+    "handvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
